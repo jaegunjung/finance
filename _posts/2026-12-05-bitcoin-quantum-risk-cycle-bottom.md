@@ -222,23 +222,44 @@ BIP-360은 사실상 키 경로를 뺀 Taproot라고 보면 됩니다(Safeheron)
 
 <figure style="margin:1.4em 0 1.8em">
 <div style="background:#fff;border:1px solid #e3e3e3;border-radius:8px;padding:12px">
-<svg viewBox="0 0 560 326" width="100%" role="img" aria-label="사이클별 고점 대비 하락률: 2013에서 2015 -84.7%, 2017에서 2018 -83.6%, 2021에서 2022 -76.7%, 2025에서 현재 -65.7% 진행 중" style="display:block;font-family:inherit">
-<text x="20" y="22" font-size="15" fill="#555">고점 대비 하락률 · 아래는 반감기 후 저점까지 기간</text>
-<line x1="20" y1="260" x2="540" y2="260" stroke="#9A9A9A"/>
-<rect x="48" y="73.7" width="84" height="186.3" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
-<text x="90" y="65" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2328">-84.7%</text>
-<rect x="173" y="76.1" width="84" height="183.9" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
-<text x="215" y="67" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2328">-83.6%</text>
-<rect x="298" y="91.3" width="84" height="168.7" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
-<text x="340" y="82" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2328">-76.7%</text>
-<rect x="423" y="115.5" width="84" height="144.5" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="1.8" stroke-dasharray="6 3"/>
-<text x="465" y="106" font-size="18" font-weight="700" text-anchor="middle" fill="#D85A30">-65.7%</text>
-<text x="465" y="76" font-size="16" text-anchor="middle" fill="#D85A30">진행 중</text>
-<g text-anchor="middle"><text x="90" y="286" font-size="17" fill="#1f2328">2013→2015</text><text x="215" y="286" font-size="17" fill="#1f2328">2017→2018</text><text x="340" y="286" font-size="17" fill="#1f2328">2021→2022</text><text x="465" y="286" font-size="17" font-weight="700" fill="#D85A30">2025→현재</text>
-<text x="90" y="312" font-size="16" fill="#666">26개월</text><text x="215" y="312" font-size="16" fill="#666">29개월</text><text x="340" y="312" font-size="16" fill="#666">30개월</text><text x="465" y="312" font-size="16" fill="#D85A30">32개월+</text></g>
+<svg viewBox="0 0 560 384" width="100%" role="img" aria-label="사이클별 고점과 저점, 하락률: 2013년 11월 $1,127에서 2015년 1월 $172까지 -84.7%, 2017년 12월 $19,665에서 2018년 12월 $3,217까지 -83.6%, 2021년 11월 $67,617에서 2022년 11월 $15,742까지 -76.7%, 2025년 10월 $124,774에서 2026년 12월 5일 $43,042까지 -65.5% 진행 중" style="display:block;font-family:inherit">
+<text x="20" y="22" font-size="15" fill="#555">고점 → 저점 하락률 · 맨 아래는 반감기 후 저점까지 기간</text>
+<line x1="20" y1="92" x2="540" y2="92" stroke="#9A9A9A"/>
+<rect x="48" y="92" width="84" height="186.3" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
+<text x="90" y="56" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">고점 $1,127</text>
+<text x="90" y="78" font-size="14" text-anchor="middle" fill="#666">2013.11.30</text>
+<text x="90" y="264.3" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2328">-84.7%</text>
+<text x="90" y="299.3" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">저점 $172</text>
+<text x="90" y="319.3" font-size="14" text-anchor="middle" fill="#666">2015.01.14</text>
+<text x="90" y="350" font-size="17" text-anchor="middle" fill="#1f2328">2013→2015</text>
+<text x="90" y="374" font-size="16" text-anchor="middle" fill="#666">26개월</text>
+<rect x="173" y="92" width="84" height="183.9" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
+<text x="215" y="56" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">고점 $19,665</text>
+<text x="215" y="78" font-size="14" text-anchor="middle" fill="#666">2017.12.16</text>
+<text x="215" y="261.9" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2328">-83.6%</text>
+<text x="215" y="296.9" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">저점 $3,217</text>
+<text x="215" y="316.9" font-size="14" text-anchor="middle" fill="#666">2018.12.15</text>
+<text x="215" y="350" font-size="17" text-anchor="middle" fill="#1f2328">2017→2018</text>
+<text x="215" y="374" font-size="16" text-anchor="middle" fill="#666">29개월</text>
+<rect x="298" y="92" width="84" height="168.7" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
+<text x="340" y="56" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">고점 $67,617</text>
+<text x="340" y="78" font-size="14" text-anchor="middle" fill="#666">2021.11.09</text>
+<text x="340" y="246.7" font-size="18" font-weight="700" text-anchor="middle" fill="#1f2328">-76.7%</text>
+<text x="340" y="281.7" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">저점 $15,742</text>
+<text x="340" y="301.7" font-size="14" text-anchor="middle" fill="#666">2022.11.10</text>
+<text x="340" y="350" font-size="17" text-anchor="middle" fill="#1f2328">2021→2022</text>
+<text x="340" y="374" font-size="16" text-anchor="middle" fill="#666">30개월</text>
+<rect x="423" y="92" width="84" height="144.1" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="465" y="56" font-size="15" font-weight="700" text-anchor="middle" fill="#D85A30">고점 $124,774</text>
+<text x="465" y="78" font-size="14" text-anchor="middle" fill="#B0461F">2025.10.07</text>
+<text x="465" y="222.1" font-size="18" font-weight="700" text-anchor="middle" fill="#D85A30">-65.5%</text>
+<text x="465" y="257.1" font-size="15" font-weight="700" text-anchor="middle" fill="#D85A30">저점 $43,042</text>
+<text x="465" y="277.1" font-size="14" text-anchor="middle" fill="#B0461F">2026.12.05</text>
+<text x="465" y="350" font-size="17" font-weight="700" text-anchor="middle" fill="#D85A30">2025→현재</text>
+<text x="465" y="374" font-size="16" text-anchor="middle" fill="#D85A30">32개월+</text>
 </svg>
 </div>
-<figcaption style="font-size:0.85em;color:var(--text-secondary);text-align:center;margin-top:8px">그림 4. 사이클별 고점 대비 하락률과 반감기 후 저점까지 기간. 현재 사이클은 진행 중입니다. 출처: jjanalysis.com 반감기 사이클 데이터.</figcaption>
+<figcaption style="font-size:0.85em;color:var(--text-secondary);text-align:center;margin-top:8px">그림 4. 사이클별 고점·저점 가격과 날짜, 고점 대비 하락률, 반감기 후 저점까지 기간. 현재 사이클 저점은 12월 5일까지의 최저가이며 진행 중입니다. 출처: jjanalysis.com 반감기 사이클 데이터.</figcaption>
 </figure>
 
 - **시간**: 반감기에서 저점까지 26개월 → 29개월 → 30개월로 늘어 왔고, 이번은 32개월째로 가장 늦습니다. 다음 반감기는 2028년 4월 무렵입니다.
