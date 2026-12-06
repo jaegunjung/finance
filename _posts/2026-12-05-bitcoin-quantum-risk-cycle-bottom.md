@@ -23,6 +23,8 @@ excerpt_en: "An NSA quantum warning pushed bitcoin to a two-year low of $53,540 
 
 **한 줄 요약: 이번 급락은 비트코인 장부가 뚫린 게 아니라, 공개키가 드러난 코인이 미래에 털릴 수 있다는 위험과 대응 일정의 불확실성을 시장이 할인한 결과입니다. 시간·가격·밸류 모두 과거 사이클 저점 구간과 겹치는 만큼, 저는 30K대까지 열어 두되 부담 없는 비중으로 분할매수해 다음 고점까지 보유할 계획입니다.**
 
+상세 자료는 글 끝의 링크를 참고하세요.
+
 ## 무슨 일이 있었나: 양자 경고와 2년 최저
 
 12월 2~3일, 미국 국가안보국(NSA)과 사이버보안·인프라보안국(CISA), 백악관 사이버국이 AI 기업들의 미공개 '발견'을 근거로 양자내성 암호(양자컴퓨터로도 풀기 어려운 암호)로의 전환을 즉시 가속하라고 권고했습니다. 즉각적이고 광범위한 위협은 아니라고 명시했지만, 애플·구글·MS·OpenAI·Anthropic 등 빅테크 8개사도 공동으로 전환을 촉구하면서 무게가 실렸습니다. 여기에 Cloudflare CEO 매튜 프린스가 RSA나 타원곡선 암호는 모두 영향을 받는다고 가정하라고 말했는데, 비트코인 서명이 바로 타원곡선 방식입니다(TIKR·Euronews, 2026.12.3).
@@ -35,9 +37,9 @@ excerpt_en: "An NSA quantum warning pushed bitcoin to a two-year low of $53,540 
 - **Strategy의 자금 배분**: 지난주 비트코인 매입(7,150만 달러)보다 STRC 매입(2억 2,710만 달러)에 세 배 넘게 썼습니다(SEC 8-K, 2026.11.30). 비트코인을 더 사기보다 우선주 가격을 방어하는 데 돈을 쓰고 있다는 뜻입니다.
 - **트럼프미디어**: 비트코인 담보대출의 담보비율이 약 87%까지 올라갔습니다(BeInCrypto).
 
-### 대응: 바이낸스는 옮기고, 전문가는 갈렸다
+### 대응: 바이낸스는 이전을 발표하고, 전문가는 갈렸다
 
-바이낸스는 공개키가 노출되지 않은 새 주소로 콜드월렛을 옮기고 양자 보안 연구에 최소 1,000만 달러를 투자한다고 발표했습니다(Investing.com, 2026.12.5). 노출 주소의 잔고는 약 24만 8,598 BTC입니다. 마이클 세일러는 공개적으로 시연된 공격은 없으며 비트코인은 업그레이드할 수 있다고 밝혔습니다. 반면 양자 대응 제안서 BIP-360의 공동저자 한 명은 경고 이후 보유분 일부를 매도했다고 밝혀, 전문가 사이에서도 반응이 엇갈렸습니다.
+바이낸스는 콜드월렛을 공개키가 노출되지 않은 새 주소로 옮기겠다고 발표했고(일정 미정), 양자 보안 연구에 최소 1,000만 달러를 투자한다고 밝혔습니다(Investing.com, 2026.12.5). 노출 주소의 잔고는 약 24만 8,598 BTC입니다. 마이클 세일러는 공개적으로 시연된 공격은 없으며 비트코인은 업그레이드할 수 있다고 밝혔습니다. 반면 양자 대응 제안서 BIP-360의 공동저자 한 명은 경고 이후 보유분 일부를 매도했다고 밝혀, 전문가 사이에서도 반응이 엇갈렸습니다.
 
 ## 무엇이 위험한가: 장부가 아니라 서명
 
@@ -100,7 +102,7 @@ excerpt_en: "An NSA quantum warning pushed bitcoin to a two-year low of $53,540 
 
 <figure style="margin:1.4em 0 1.8em">
 <div style="background:#fff;border:1px solid #e3e3e3;border-radius:8px;padding:12px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
-<svg viewBox="0 0 300 404" role="img" aria-label="단기 노출 공격 경로: 대기열 공개, 공개키 복사, 개인키 계산 약 9분, 수수료 높인 가로채기, 채굴자가 해커 거래 선택" style="display:block;flex:1 1 260px;max-width:340px;font-family:inherit">
+<svg viewBox="0 0 300 404" role="img" aria-label="단기 노출 공격 경로: 대기열 공개, 공개키 복사, 개인키 계산 약 9~12분, 수수료 높인 가로채기, 채굴자가 해커 거래 선택" style="display:block;flex:1 1 260px;max-width:340px;font-family:inherit">
 <defs><marker id="q2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#888"/></marker></defs>
 <rect x="10" y="8" width="280" height="54" rx="8" fill="#FAECE7" stroke="#D85A30" stroke-width="1.5"/>
 <text x="150" y="31" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2328">단기 노출</text>
@@ -113,7 +115,7 @@ excerpt_en: "An NSA quantum warning pushed bitcoin to a two-year low of $53,540 
 <text x="150" y="177" font-size="14" text-anchor="middle" fill="#1f2328">② 공개키 복사</text>
 <line x1="150" y1="196" x2="150" y2="212" stroke="#888" stroke-width="1.5" marker-end="url(#q2a)"/>
 <rect x="20" y="216" width="260" height="44" rx="6" fill="#FAECE7" stroke="#D85A30" stroke-width="1.5"/>
-<text x="150" y="243" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">③ 개인키 계산 (약 9분)</text>
+<text x="150" y="243" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">③ 개인키 계산 (약 9~12분)</text>
 <line x1="150" y1="262" x2="150" y2="278" stroke="#888" stroke-width="1.5" marker-end="url(#q2a)"/>
 <rect x="20" y="282" width="260" height="44" rx="6" fill="#F2F2F2" stroke="#9A9A9A"/>
 <text x="150" y="309" font-size="14" text-anchor="middle" fill="#1f2328">④ 수수료 높인 가로채기 거래</text>
@@ -152,7 +154,7 @@ excerpt_en: "An NSA quantum warning pushed bitcoin to a two-year low of $53,540 
 
 ### 장기 노출: 이미 드러난 공개키 공격
 
-장부에 공개키가 이미 드러난 잔고는 시간 제한이 없습니다. 잔고가 큰 주소를 골라 며칠에 걸쳐 개인키를 역산한 뒤, 정상 서명으로 잔고 전부를 옮기면 됩니다. 그래서 **초기 양자컴퓨터로 먼저 가능해지는 쪽은 이 경로**입니다. 막는 방법은 Q-Day 전에 공개키가 숨겨진 새 주소로 옮기거나, 옮기지 않은 코인을 동결하는 것입니다. 바이낸스가 콜드월렛부터 옮긴 이유가 여기에 있습니다.
+장부에 공개키가 이미 드러난 잔고는 시간 제한이 없습니다. 잔고가 큰 주소를 골라 며칠에 걸쳐 개인키를 역산한 뒤, 정상 서명으로 잔고 전부를 옮기면 됩니다. 그래서 **초기 양자컴퓨터로 먼저 가능해지는 쪽은 이 경로**입니다. 막는 방법은 Q-Day 전에 공개키가 숨겨진 새 주소로 옮기거나, 옮기지 않은 코인을 동결하는 것입니다. 바이낸스가 콜드월렛부터 옮기겠다고 발표한 이유가 여기에 있습니다.
 
 ## 언제 가능해지나: 논리 큐비트 약 1,200개
 
@@ -223,7 +225,7 @@ BIP-360은 사실상 키 경로를 뺀 Taproot라고 보면 됩니다(Safeheron)
 <figure style="margin:1.4em 0 1.8em">
 <div style="background:#fff;border:1px solid #e3e3e3;border-radius:8px;padding:12px">
 <svg viewBox="0 0 560 384" width="100%" role="img" aria-label="사이클별 고점과 저점, 하락률: 2013년 11월 $1,127에서 2015년 1월 $172까지 -84.7%, 2017년 12월 $19,665에서 2018년 12월 $3,217까지 -83.6%, 2021년 11월 $67,617에서 2022년 11월 $15,742까지 -76.7%, 2025년 10월 $124,774에서 2026년 12월 5일 $43,042까지 -65.5% 진행 중" style="display:block;font-family:inherit">
-<text x="20" y="22" font-size="15" fill="#555">고점 → 저점 하락률 · 맨 아래는 반감기 후 저점까지 기간</text>
+<text x="20" y="22" font-size="15" fill="#555">고점 → 저점 하락률</text>
 <line x1="20" y1="92" x2="540" y2="92" stroke="#9A9A9A"/>
 <rect x="48" y="92" width="84" height="186.3" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
 <text x="90" y="56" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">고점 $1,127</text>
@@ -232,7 +234,7 @@ BIP-360은 사실상 키 경로를 뺀 Taproot라고 보면 됩니다(Safeheron)
 <text x="90" y="299.3" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">저점 $172</text>
 <text x="90" y="319.3" font-size="14" text-anchor="middle" fill="#666">2015.01.14</text>
 <text x="90" y="350" font-size="17" text-anchor="middle" fill="#1f2328">2013→2015</text>
-<text x="90" y="374" font-size="16" text-anchor="middle" fill="#666">26개월</text>
+<text x="90" y="374" font-size="15" text-anchor="middle" fill="#666">반감기 후 26개월</text>
 <rect x="173" y="92" width="84" height="183.9" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
 <text x="215" y="56" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">고점 $19,665</text>
 <text x="215" y="78" font-size="14" text-anchor="middle" fill="#666">2017.12.16</text>
@@ -240,7 +242,7 @@ BIP-360은 사실상 키 경로를 뺀 Taproot라고 보면 됩니다(Safeheron)
 <text x="215" y="296.9" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">저점 $3,217</text>
 <text x="215" y="316.9" font-size="14" text-anchor="middle" fill="#666">2018.12.15</text>
 <text x="215" y="350" font-size="17" text-anchor="middle" fill="#1f2328">2017→2018</text>
-<text x="215" y="374" font-size="16" text-anchor="middle" fill="#666">29개월</text>
+<text x="215" y="374" font-size="15" text-anchor="middle" fill="#666">반감기 후 29개월</text>
 <rect x="298" y="92" width="84" height="168.7" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
 <text x="340" y="56" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">고점 $67,617</text>
 <text x="340" y="78" font-size="14" text-anchor="middle" fill="#666">2021.11.09</text>
@@ -248,15 +250,15 @@ BIP-360은 사실상 키 경로를 뺀 Taproot라고 보면 됩니다(Safeheron)
 <text x="340" y="281.7" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">저점 $15,742</text>
 <text x="340" y="301.7" font-size="14" text-anchor="middle" fill="#666">2022.11.10</text>
 <text x="340" y="350" font-size="17" text-anchor="middle" fill="#1f2328">2021→2022</text>
-<text x="340" y="374" font-size="16" text-anchor="middle" fill="#666">30개월</text>
+<text x="340" y="374" font-size="15" text-anchor="middle" fill="#666">반감기 후 30개월</text>
 <rect x="423" y="92" width="84" height="144.1" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="1.8" stroke-dasharray="6 3"/>
 <text x="465" y="56" font-size="15" font-weight="700" text-anchor="middle" fill="#D85A30">고점 $124,774</text>
 <text x="465" y="78" font-size="14" text-anchor="middle" fill="#B0461F">2025.10.07</text>
 <text x="465" y="222.1" font-size="18" font-weight="700" text-anchor="middle" fill="#D85A30">-65.5%</text>
 <text x="465" y="257.1" font-size="15" font-weight="700" text-anchor="middle" fill="#D85A30">저점 $43,042</text>
-<text x="465" y="277.1" font-size="14" text-anchor="middle" fill="#B0461F">2026.12.05</text>
+<text x="465" y="277.1" font-size="14" text-anchor="middle" fill="#B0461F">2026.12.05 · 진행 중</text>
 <text x="465" y="350" font-size="17" font-weight="700" text-anchor="middle" fill="#D85A30">2025→현재</text>
-<text x="465" y="374" font-size="16" text-anchor="middle" fill="#D85A30">32개월+</text>
+<text x="465" y="374" font-size="15" text-anchor="middle" fill="#D85A30">반감기 후 32개월+</text>
 </svg>
 </div>
 <figcaption style="font-size:0.85em;color:var(--text-secondary);text-align:center;margin-top:8px">그림 4. 사이클별 고점·저점 가격과 날짜, 고점 대비 하락률, 반감기 후 저점까지 기간. 현재 사이클 저점은 12월 5일까지의 최저가이며 진행 중입니다. 출처: jjanalysis.com 반감기 사이클 데이터.</figcaption>
@@ -341,6 +343,8 @@ BIP-360은 사실상 키 경로를 뺀 Taproot라고 보면 됩니다(Safeheron)
 이번 급락의 본질은 "비트코인 암호가 뚫렸다"가 아니라 "언젠가 뚫릴 수 있는 코인이 얼마나 되고, 그 전에 옮길 수 있느냐"에 대한 불확실성입니다. 주소와 잔고는 여전히 안전하고, 위험은 공개키가 드러난 코인에 집중돼 있습니다. 해결책은 이미 초안과 시험 구현이 있지만, 활성화 합의와 사용자 이전은 아직 시작 전입니다.
 
 동시에 시간·낙폭·밸류에이션·심리 모두 과거 사이클 저점 구간과 겹칩니다. 저는 양자 리스크를 무시하지 않되, 바닥을 정확히 맞히려 하기보다 부담 없는 비중으로 나눠 사고, 위의 여섯 가지 신호를 꾸준히 점검하려 합니다.
+
+**더 자세히 보기:** 이 글에 다 담지 못한 그림 9개, 비교 표, 수치 계산과 전체 출처는 <a href="https://docs.google.com/document/d/1qeBoA8gSaI3RvqPY57HP93Btkf-MZRqSTr18mAgXAk8/view" target="_blank" rel="noopener">상세 분석 문서(구글 문서)</a>에 정리해 두었습니다.
 
 ---
 
