@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add crypto/data/btc_daily.csv
+          git add crypto/data/btc_daily.csv crypto/data/btc_cycle_low.json
           if git diff --staged --quiet; then
             echo "No data changes to commit."
           else

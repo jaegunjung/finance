@@ -786,6 +786,8 @@ const fmtBtcDate = d => { const [y,m] = d.split('-').map(Number); return `${MONT
 // ── State ──
 let btcChart, btcRsiChart;
 let btcDates = [], btcPrices = [];
+// Current-cycle intraday low ({date, price}); the daily CSV is a 00:00 UTC snapshot and misses intraday lows
+let btcCycleLow = null;
 let showRainbow = true;
 let showBtcMarkers = true;
 let showBtcTrades = false;
@@ -1678,6 +1680,15 @@ async function loadBtcData(){
   let dataSource = 'hardcoded';
   let csvEndDate = '', apiStartDate = '';
 
+  // 0. Stored current-cycle intraday low (running minimum, kept by scripts/update_btc.py)
+  try {
+    const lowR = await fetch('{{ "/crypto/data/btc_cycle_low.json" | relative_url }}');
+    if (lowR.ok) {
+      const j = await lowR.json();
+      if (j && j.date && j.price > 0) btcCycleLow = { date: j.date, price: +j.price };
+    }
+  } catch(e) { console.log('Cycle low unavailable:', e.message); }
+
   // 1. Try local daily CSV
   try {
     const csvUrl = '{{ "/crypto/data/btc_daily.csv" | relative_url }}';
@@ -1871,7 +1882,13 @@ function buildHalvingTable() {
   HALVING_CYCLES_DEF.forEach((c,i) => {
     const isLast = i===HALVING_CYCLES_DEF.length-1;
     const peak = findMax(c.peakFrom, c.peakTo);
-    const trough = peak ? findMin(peak.idx+1, c.troughTo) : null;
+    let trough = peak ? findMin(peak.idx+1, c.troughTo) : null;
+    // Current cycle: the daily series only has one snapshot per day, so use the stored
+    // intraday low when it is lower; this keeps the trough from drifting up to later prices.
+    if (c.isDynamic && peak && btcCycleLow && btcCycleLow.date > peak.date
+        && (!trough || btcCycleLow.price < trough.price)) {
+      trough = { date: btcCycleLow.date, price: btcCycleLow.price };
+    }
 
     const preTroughP = i===0 ? c.preTroughPrice : prevTroughPrice;
     const gainX = (peak&&preTroughP) ? (peak.price/preTroughP) : null;
