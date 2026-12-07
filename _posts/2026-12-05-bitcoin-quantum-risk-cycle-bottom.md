@@ -226,7 +226,7 @@ Separate from the quantum issue, price is in the late stage of a bear market in 
 
 <figure style="margin:1.4em 0 1.8em">
 <div style="background:#fff;border:1px solid #e3e3e3;border-radius:8px;padding:12px">
-<svg viewBox="0 0 560 384" width="100%" role="img" aria-label="Peaks, troughs and drawdowns by cycle: $1,127 (Nov 2013) to $172 (Jan 2015) -84.7%; $19,665 (Dec 2017) to $3,217 (Dec 2018) -83.6%; $67,617 (Nov 2021) to $15,742 (Nov 2022) -76.7%; $124,774 (Oct 2025) to $43,042 (Dec 5, 2026) -65.5%, ongoing" style="display:block;font-family:inherit">
+<svg viewBox="0 0 560 384" width="100%" role="img" aria-label="Peaks, troughs and drawdowns by cycle: $1,127 (Nov 2013) to $172 (Jan 2015) -84.7%; $19,665 (Dec 2017) to $3,217 (Dec 2018) -83.6%; $67,617 (Nov 2021) to $15,742 (Nov 2022) -76.7%; $124,774 (Oct 2025) to $41,034 (Dec 5, 2026) -67.1%, ongoing" style="display:block;font-family:inherit">
 <text x="20" y="22" font-size="15" fill="#555">Peak → trough drawdown</text>
 <line x1="20" y1="92" x2="540" y2="92" stroke="#9A9A9A"/>
 <rect x="48" y="92" width="84" height="186.3" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
@@ -253,12 +253,12 @@ Separate from the quantum issue, price is in the late stage of a bear market in 
 <text x="340" y="301.7" font-size="14" text-anchor="middle" fill="#666">Nov 10, 2022</text>
 <text x="340" y="350" font-size="17" text-anchor="middle" fill="#1f2328">2021→2022</text>
 <text x="340" y="374" font-size="15" text-anchor="middle" fill="#666">Halving +30 mo</text>
-<rect x="423" y="92" width="84" height="144.1" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="1.8" stroke-dasharray="6 3"/>
+<rect x="423" y="92" width="84" height="147.6" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="1.8" stroke-dasharray="6 3"/>
 <text x="465" y="56" font-size="15" font-weight="700" text-anchor="middle" fill="#D85A30">Peak $124,774</text>
 <text x="465" y="78" font-size="14" text-anchor="middle" fill="#B0461F">Oct 7, 2025</text>
-<text x="465" y="222.1" font-size="18" font-weight="700" text-anchor="middle" fill="#D85A30">-65.5%</text>
-<text x="465" y="257.1" font-size="15" font-weight="700" text-anchor="middle" fill="#D85A30">Trough $43,042</text>
-<text x="465" y="277.1" font-size="14" text-anchor="middle" fill="#B0461F">Dec 5, 2026</text>
+<text x="465" y="225.6" font-size="18" font-weight="700" text-anchor="middle" fill="#D85A30">-67.1%</text>
+<text x="465" y="260.6" font-size="15" font-weight="700" text-anchor="middle" fill="#D85A30">Trough $41,034</text>
+<text x="465" y="280.6" font-size="14" text-anchor="middle" fill="#B0461F">Dec 5, 2026</text>
 <text x="465" y="350" font-size="17" font-weight="700" text-anchor="middle" fill="#D85A30">2025→now</text>
 <text x="465" y="374" font-size="15" text-anchor="middle" fill="#D85A30">Halving +32 mo+</text>
 </svg>
@@ -267,7 +267,7 @@ Separate from the quantum issue, price is in the late stage of a bear market in 
 </figure>
 
 - **Time**: The time from halving to bottom has lengthened from 26 → 29 → 30 months, and this cycle is at month 32, the latest yet. The next halving is around April 2028.
-- **Drawdown**: Peak-to-trough declines are shrinking, and this cycle is at -66% so far. On the other hand, this time the trough has fallen below the previous cycle's peak (to 63.7% of it), which is deeper than in the past.
+- **Drawdown**: Peak-to-trough declines are shrinking, and this cycle is at -67% so far. On the other hand, this time the trough has fallen below the previous cycle's peak (to 60.7% of it), which is deeper than in the past.
 - **Shrinking upside multiples**: The multiple from the prior trough to the next peak has shrunk from 564x → 114x → 21x → 7.9x. As the market matures, volatility is getting smaller.
 - **Sentiment and volume**: The daily RSI dropped below the oversold line, and volume surged along with the crash — a textbook picture of capitulation (TradingView).
 
@@ -559,7 +559,7 @@ BIP-360은 사실상 키 경로를 뺀 Taproot라고 보면 됩니다(Safeheron)
 
 <figure style="margin:1.4em 0 1.8em">
 <div style="background:#fff;border:1px solid #e3e3e3;border-radius:8px;padding:12px">
-<svg viewBox="0 0 560 384" width="100%" role="img" aria-label="사이클별 고점과 저점, 하락률: 2013년 11월 $1,127에서 2015년 1월 $172까지 -84.7%, 2017년 12월 $19,665에서 2018년 12월 $3,217까지 -83.6%, 2021년 11월 $67,617에서 2022년 11월 $15,742까지 -76.7%, 2025년 10월 $124,774에서 2026년 12월 5일 $43,042까지 -65.5% 진행 중" style="display:block;font-family:inherit">
+<svg viewBox="0 0 560 384" width="100%" role="img" aria-label="사이클별 고점과 저점, 하락률: 2013년 11월 $1,127에서 2015년 1월 $172까지 -84.7%, 2017년 12월 $19,665에서 2018년 12월 $3,217까지 -83.6%, 2021년 11월 $67,617에서 2022년 11월 $15,742까지 -76.7%, 2025년 10월 $124,774에서 2026년 12월 5일 $41,034까지 -67.1% 진행 중" style="display:block;font-family:inherit">
 <text x="20" y="22" font-size="15" fill="#555">고점 → 저점 하락률</text>
 <line x1="20" y1="92" x2="540" y2="92" stroke="#9A9A9A"/>
 <rect x="48" y="92" width="84" height="186.3" rx="3" fill="#E8E8E8" stroke="#9A9A9A"/>
@@ -586,12 +586,12 @@ BIP-360은 사실상 키 경로를 뺀 Taproot라고 보면 됩니다(Safeheron)
 <text x="340" y="301.7" font-size="14" text-anchor="middle" fill="#666">2022.11.10</text>
 <text x="340" y="350" font-size="17" text-anchor="middle" fill="#1f2328">2021→2022</text>
 <text x="340" y="374" font-size="15" text-anchor="middle" fill="#666">반감기 후 30개월</text>
-<rect x="423" y="92" width="84" height="144.1" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="1.8" stroke-dasharray="6 3"/>
+<rect x="423" y="92" width="84" height="147.6" rx="3" fill="#FAECE7" stroke="#D85A30" stroke-width="1.8" stroke-dasharray="6 3"/>
 <text x="465" y="56" font-size="15" font-weight="700" text-anchor="middle" fill="#D85A30">고점 $124,774</text>
 <text x="465" y="78" font-size="14" text-anchor="middle" fill="#B0461F">2025.10.07</text>
-<text x="465" y="222.1" font-size="18" font-weight="700" text-anchor="middle" fill="#D85A30">-65.5%</text>
-<text x="465" y="257.1" font-size="15" font-weight="700" text-anchor="middle" fill="#D85A30">저점 $43,042</text>
-<text x="465" y="277.1" font-size="14" text-anchor="middle" fill="#B0461F">2026.12.05 · 진행 중</text>
+<text x="465" y="225.6" font-size="18" font-weight="700" text-anchor="middle" fill="#D85A30">-67.1%</text>
+<text x="465" y="260.6" font-size="15" font-weight="700" text-anchor="middle" fill="#D85A30">저점 $41,034</text>
+<text x="465" y="280.6" font-size="14" text-anchor="middle" fill="#B0461F">2026.12.05 · 진행 중</text>
 <text x="465" y="350" font-size="17" font-weight="700" text-anchor="middle" fill="#D85A30">2025→현재</text>
 <text x="465" y="374" font-size="15" text-anchor="middle" fill="#D85A30">반감기 후 32개월+</text>
 </svg>
@@ -600,7 +600,7 @@ BIP-360은 사실상 키 경로를 뺀 Taproot라고 보면 됩니다(Safeheron)
 </figure>
 
 - **시간**: 반감기에서 저점까지 26개월 → 29개월 → 30개월로 늘어 왔고, 이번은 32개월째로 가장 늦습니다. 다음 반감기는 2028년 4월 무렵입니다.
-- **낙폭**: 고점 대비 하락률은 줄어드는 추세이고, 이번은 현재까지 -66%입니다. 반면 저점이 전 사이클 고점보다 낮아진 비율(63.7%)은 과거보다 깊습니다.
+- **낙폭**: 고점 대비 하락률은 줄어드는 추세이고, 이번은 현재까지 -67%입니다. 반면 저점이 전 사이클 고점보다 낮아진 비율(60.7%)은 과거보다 깊습니다.
 - **상승 배수 축소**: 직전 저점 대비 다음 고점 배수는 564배 → 114배 → 21배 → 7.9배로 줄었습니다. 시장이 성숙하며 변동성이 작아지는 흐름입니다.
 - **심리와 거래량**: 일봉 RSI가 과매도 구간 아래로 내려갔고, 급락과 함께 거래량이 크게 늘어 투매(capitulation)의 전형적인 모습을 보였습니다(TradingView).
 
